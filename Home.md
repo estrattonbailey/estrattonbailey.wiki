@@ -46,7 +46,9 @@ Presta is small and [aims to remain small](https://ar.al/2020/08/07/what-is-the-
 
 At the moment the roadmap is made up of a few things:
 - core stability and further performance improvements
-- better deployment story (pretty manual atm)
+- better deployment story, with easy multi-platform support
 - establish ecosystem of companion libraries (already WIP)
 
+## Goals
 
+Create a fun and inclusive community of people who like to make nice pieces of internet that are good for everyone (and the environment, when we can).
